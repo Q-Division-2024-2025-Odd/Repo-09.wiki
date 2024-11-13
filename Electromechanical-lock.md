@@ -62,7 +62,9 @@ Objective defined:---
 |10.|Electromechanical LOCK  should have source of power for the lock like battery,solar etc|
 |11.|Electromechanical LOCK  should have accessing the lock types like pin,biometric etc|
  
- PROBLEM DEFINITION VERSION 1.1
+ 
+
+PROBLEM DEFINITION VERSION 1.1
 "Design and Develop a ELECTROMECHANICAL LOCK contain objectives like should have Alert system &proper compatibility .It should be Semi automatic and have Anti theft. It should be Water Resistant and proper battery backup, user friendly .should contain DC motor
  
  
